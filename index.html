@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #fbeff5;
+      font-family: "Georgia", serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    /* Gift Box Intro */
+    #gift-screen {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: #fbeff5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+      transition: opacity 1s ease;
+    }
+
+    #gift-box {
+      width: 150px;
+      height: 150px;
+      background: #ff7eb9;
+      border-radius: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+      font-size: 22px;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    #gift-box:hover {
+      transform: scale(1.1);
+      background: #ff3c89;
+    }
+
+    /* Book */
+    .book {
+      width: 95%;
+      height: 95%;
+      position: relative;
+      display: none;
+      background: white;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      padding: 20px;
+      box-sizing: border-box;
+      background: white;
+      opacity: 0;
+      transform: translateX(100%);
+      transition: all 0.6s ease;
+    }
+
+    .page.active {
+      opacity: 1;
+      transform: translateX(0);
+      z-index: 1;
+    }
+
+    .page.to-left {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+
+    .page-content {
+      height: 100%;
+      overflow-y: auto;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    .page img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    /* Index Styling */
+    .toc {
+      list-style: none;
+      padding: 0;
+    }
+    .toc li {
+      background: #ffe4f2;
+      margin: 6px 0;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Controls */
+    .controls {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 14px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #ff7eb9;
+      color: white;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #ff3c89;
+    }
+  </style>
+</head>
+<body>
+  <!-- Gift Box Intro -->
+  <div id="gift-screen">
+    <div id="gift-box">🎁<br>Click Me</div>
+  </div>
+
+  <!-- Flipbook -->
+  <div class="book" id="book">
+    <!-- COVER PAGE -->
+    <div class="page active">
+      <div class="page-content" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+        <h1>💝 Happy Birthday 💝</h1>
+        <p>To my dearest love, this book is made just for you.</p>
+      </div>
+    </div>
+
+    <!-- ABOUT ME PAGE -->
+    <div class="page">
+      <div class="page-content">
+        <h2>About Me</h2>
+        <p>Write about yourself here… maybe how much she means to you 💕</p>
+      </div>
+    </div>
+
+    <!-- INDEX PAGE -->
+    <div class="page">
+      <div class="page-content">
+        <h2>Table of Contents</h2>
+        <ul class="toc">
+          <li>Chapter 1 – Our First Memory</li>
+          <li>Chapter 2 – Funny Moments</li>
+          <li>Chapter 3 – The Adventures</li>
+          <li>Chapter 4 – Sweet Surprises</li>
+          <li>Chapter 5 – What I Love About You</li>
+          <li>Chapter 6 – Our Dreams</li>
+          <li>Chapter 7 – Silly Fights</li>
+          <li>Chapter 8 – Romantic Dates</li>
+          <li>Chapter 9 – Lessons Learned</li>
+          <li>Chapter 10 – The Future</li>
+          <li>Chapter 11 – Travel Memories</li>
+          <li>Chapter 12 – Food Adventures</li>
+          <li>Chapter 13 – Cute Texts</li>
+          <li>Chapter 14 – Special Songs</li>
+          <li>Chapter 15 – Inside Jokes</li>
+          <li>Chapter 16 – My Promises</li>
+          <li>Chapter 17 – Why You’re Amazing</li>
+          <li>Chapter 18 – My Favorite Things About You</li>
+          <li>Chapter 19 – The Big Surprises</li>
+          <li>Chapter 20 – Forever With You</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 20 CHAPTERS -->
+    <div class="page"><div class="page-content"><h2>Chapter 1 – Our First Memory</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 2 – Funny Moments</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 3 – The Adventures</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 4 – Sweet Surprises</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 5 – What I Love About You</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 6 – Our Dreams</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 7 – Silly Fights</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 8 – Romantic Dates</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 9 – Lessons Learned</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 10 – The Future</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 11 – Travel Memories</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 12 – Food Adventures</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 13 – Cute Texts</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 14 – Special Songs</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 15 – Inside Jokes</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 16 – My Promises</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 17 – Why You’re Amazing</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 18 – My Favorite Things About You</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 19 – The Big Surprises</h2><p>Your story here…</p></div></div>
+    <div class="page"><div class="page-content"><h2>Chapter 20 – Forever With You</h2><p>Your story here…</p></div></div>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls" style="display:none;" id="controls">
+    <button id="prev">⬅ Prev</button>
+    <button id="next">Next ➡</button>
+  </div>
+
+  <script>
+    const giftScreen = document.getElementById("gift-screen");
+    const giftBox = document.getElementById("gift-box");
+    const book = document.getElementById("book");
+    const controls = document.getElementById("controls");
+    const pages = document.querySelectorAll(".page");
+    let currentPage = 0;
+
+    giftBox.addEventListener("click", () => {
+      giftScreen.style.opacity = "0";
+      setTimeout(() => {
+        giftScreen.style.display = "none";
+        book.style.display = "block";
+        controls.style.display = "flex";
+      }, 1000);
+    });
+
+    function showPage(index, direction = "next") {
+      pages.forEach((page, i) => {
+        page.classList.remove("active", "to-left");
+        if (i === index) {
+          page.classList.add("active");
+        } else if (i < index && direction === "next") {
+          page.classList.add("to-left");
+        }
+      });
+    }
+
+    document.getElementById("next").addEventListener("click", () => {
+      if (currentPage < pages.length - 1) {
+        currentPage++;
+        showPage(currentPage, "next");
+      }
+    });
+
+    document.getElementById("prev").addEventListener("click", () => {
+      if (currentPage > 0) {
+        currentPage--;
+        showPage(currentPage, "prev");
+      }
+    });
+
+    // Swipe support
+    let startX = 0;
+    book.addEventListener("touchstart", (e) => {
+      startX = e.touches[0].clientX;
+    });
+
+    book.addEventListener("touchend", (e) => {
+      let endX = e.changedTouches[0].clientX;
+      if (startX - endX > 50) {
+        // swipe left → next
+        if (currentPage < pages.length - 1) {
+          currentPage++;
+          showPage(currentPage, "next");
+        }
+      } else if (endX - startX > 50) {
+        // swipe right → prev
+        if (currentPage > 0) {
+          currentPage--;
+          showPage(currentPage, "prev");
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
